@@ -1,16 +1,20 @@
-## Hi there 👋
+# Syed Decor
 
-<!--
-**syeddecor/syeddecor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Vanity, bathroom & kitchen organizers in Pakistan — everything in its place.
 
-Here are some ideas to get you started:
+Syed Decor offers organizers for the vanity, bath and kitchen, with brushed gold frames and marble-effect trays.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Official website:** [syeddecor.com](https://syeddecor.com)
+
+## Shop by space
+
+- The Vanity
+- The Bathroom
+- The Bedroom
+- The Kitchen
+- Gifting
+- Metal Cages
+- Decorative Trays
+- Dining Collection
+
+Visit [https://syeddecor.com](https://syeddecor.com) to shop the collection.
